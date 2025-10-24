@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriSmart - Agricultural Solution</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Login Page -->
+    <div id="loginPage" class="page active">
+        <div class="login-container">
+            <div class="login-header">
+                <h1><i class="fas fa-seedling"></i> AgriSmart</h1>
+                <p>Your Agricultural Companion</p>
+            </div>
+            <form class="login-form">
+                <div class="input-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" placeholder="Username" required>
+                </div>
+                <div class="input-group">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Password" required>
+                </div>
+                <button type="submit" class="login-btn">Login</button>
+                <p class="register-link">Don't have an account? <a href="#">Register</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Main Dashboard -->
+    <div id="dashboard" class="page">
+        <!-- Header -->
+        <header class="header">
+            <div class="nav-brand">
+                <i class="fas fa-seedling"></i>
+                <span>AgriSmart</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#cropPrediction">Crop Prediction</a>
+                <a href="#marketPrices">Market Prices</a>
+                <a href="#fertilizers">Fertilizers</a>
+                <a href="#transport">Transport</a>
+                <a href="#schemes">Gov Schemes</a>
+                <button id="chatbotToggle" class="chatbot-btn">
+                    <i class="fas fa-robot"></i> Help
+                </button>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Crop Prediction Section -->
+            <section id="cropPrediction" class="section">
+                <h2><i class="fas fa-chart-line"></i> Crop Prediction & Solutions</h2>
+                <div class="prediction-container">
+                    <div class="input-card">
+                        <h3>Enter Soil & Weather Details</h3>
+                        <form id="predictionForm">
+                            <div class="form-group">
+                                <label>Soil Type:</label>
+                                <select>
+                                    <option>Clay</option>
+                                    <option>Loam</option>
+                                    <option>Sandy</option>
+                                    <option>Black Soil</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Rainfall (mm):</label>
+                                <input type="number" placeholder="Enter rainfall">
+                            </div>
+                            <div class="form-group">
+                                <label>Temperature (°C):</label>
+                                <input type="number" placeholder="Enter temperature">
+                            </div>
+                            <button type="submit">Predict Crop</button>
+                        </form>
+                    </div>
+                    <div class="result-card">
+                        <h3>Prediction Results</h3>
+                        <div id="predictionResult" class="result-placeholder">
+                            <p>Enter details to get crop prediction and solutions</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Market Prices Section -->
+            <section id="marketPrices" class="section">
+                <h2><i class="fas fa-tags"></i> Crop Market Prices</h2>
+                <div class="price-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Crop</th>
+                                <th>Minimum Price</th>
+                                <th>Average Price</th>
+                                <th>Maximum Price</th>
+                                <th>Trend</th>
+                            </tr>
+                        </thead>
+                        <tbody id="priceTableBody">
+                            <!-- Prices will be populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Fertilizers Section -->
+            <section id="fertilizers" class="section">
+                <h2><i class="fas fa-flask"></i> Fertilizer Details</h2>
+                <div class="fertilizer-grid">
+                    <div class="fertilizer-card">
+                        <h3>Urea</h3>
+                        <p><strong>For Crops:</strong> Wheat, Rice, Corn</p>
+                        <p><strong>Price:</strong> ₹250/bag</p>
+                        <p><strong>Usage:</strong> 100kg/acre</p>
+                    </div>
+                    <div class="fertilizer-card">
+                        <h3>DAP</h3>
+                        <p><strong>For Crops:</strong> Pulses, Oilseeds</p>
+                        <p><strong>Price:</strong> ₹600/bag</p>
+                        <p><strong>Usage:</strong> 50kg/acre</p>
+                    </div>
+                    <div class="fertilizer-card">
+                        <h3>NPK</h3>
+                        <p><strong>For Crops:</strong> Fruits, Vegetables</p>
+                        <p><strong>Price:</strong> ₹450/bag</p>
+                        <p><strong>Usage:</strong> 75kg/acre</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Transport Section -->
+            <section id="transport" class="section">
+                <h2><i class="fas fa-truck"></i> Transport Services</h2>
+                <div class="transport-options">
+                    <div class="transport-card">
+                        <h3>Local Transport</h3>
+                        <p><strong>Contact:</strong> Raj Transport - 9876543210</p>
+                        <p><strong>Rate:</strong> ₹5/km</p>
+                    </div>
+                    <div class="transport-card">
+                        <h3>State Transport</h3>
+                        <p><strong>Contact:</strong> GTA Logistics - 9876543211</p>
+                        <p><strong>Rate:</strong> ₹8/km</p>
+                    </div>
+                    <div class="transport-card">
+                        <h3>National Transport</h3>
+                        <p><strong>Contact:</strong> National Carriers - 9876543212</p>
+                        <p><strong>Rate:</strong> ₹12/km</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Government Schemes Section -->
+            <section id="schemes" class="section">
+                <h2><i class="fas fa-landmark"></i> Government Schemes</h2>
+                <div class="schemes-list">
+                    <div class="scheme-card">
+                        <h3>PM-KISAN</h3>
+                        <p>₹6000 per year to all farmer families</p>
+                        <button class="info-btn">More Info</button>
+                    </div>
+                    <div class="scheme-card">
+                        <h3>Soil Health Card</h3>
+                        <p>Get soil health card for better farming</p>
+                        <button class="info-btn">More Info</button>
+                    </div>
+                    <div class="scheme-card">
+                        <h3>Crop Insurance</h3>
+                        <p>Protect your crops from natural calamities</p>
+                        <button class="info-btn">More Info</button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Chatbot -->
+    <div id="chatbot" class="chatbot-container">
+        <div class="chatbot-header">
+            <h3><i class="fas fa-robot"></i> Agri Assistant</h3>
+            <button id="closeChatbot" class="close-btn">&times;</button>
+        </div>
+        <div id="chatMessages" class="chat-messages">
+            <div class="bot-message">
+                Hello! I'm Agri Assistant. How can I help you today?
+            </div>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="userInput" placeholder="Ask me about the app...">
+            <button id="sendMessage"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
